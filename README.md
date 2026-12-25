@@ -1,4 +1,36 @@
-# SURF CALTECH 2023 README
+# Sediment Particle Detection & Analysis
+
+**Caltech Summer Undergraduate Research Fellowship · Summer 2023 · Computer vision**
+
+Research code for detecting sediment flocs in experimental imagery and analyzing changes in particle size and counts over time. The repository records image-processing experiments, YOLOv4 detector configurations and dataset preparation, and exploratory Python analysis.
+
+## Research workflow
+
+```mermaid
+flowchart LR
+  V["Experimental video"] --> F["Frame extraction"]
+  F --> I["Original / gradient / binary images"]
+  I --> D["Detector experiments"]
+  D --> A["Particle measurements"]
+  A --> S["Size distributions and trends"]
+```
+
+| Component | What it contains |
+| --- | --- |
+| [frame_extractor.py](frame_extractor.py) | Video-to-frame extraction |
+| [PARTICLE_DETECTOR_ORIGINAL/](PARTICLE_DETECTOR_ORIGINAL/) | Original-image detector configuration and data preparation |
+| [PARTICLE_DETECTOR_GRADIENT/](PARTICLE_DETECTOR_GRADIENT/) | Gradient-image detector experiments |
+| [PARTICLE_DETECTOR_BINARY/](PARTICLE_DETECTOR_BINARY/) | Binary-image detector experiments |
+| [main.py](main.py), [table_creator.py](table_creator.py) | Particle-size and distribution analysis |
+| [pixel_to_real_convertor.py](pixel_to_real_convertor.py) | Measurement conversion utility |
+
+This is historical research code. The detailed experiment notes below retain the original scientific context, figures, limitations and collaborator acknowledgments. Local file paths and legacy dependencies may require adaptation; no new reproduction or performance claim is made here.
+
+**Original repository:** [bayush11/Caltech_SURF_2023](https://github.com/bayush11/Caltech_SURF_2023).
+
+---
+
+## Original research notes
 
 # Background
 
